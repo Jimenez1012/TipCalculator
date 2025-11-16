@@ -1,1 +1,1 @@
-ContadorManual es una aplicación .NET MAUI la cual permite contar cualquier cosaLayouts muestra ejemplo de uso de los layouts de .NET MAUI
+TipCalculator es una aplicación .NET MAUI la cual permite calcular propina de diversas maneras
